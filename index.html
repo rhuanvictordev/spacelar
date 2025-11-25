@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NixTech</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="index.html" style="text-decoration: none; color: white;" ><h1 class="logo">NixTech</h1></a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Quem Somos</a></li>
+                    <li><a href="#services">Equipe</a></li>
+                    <li><a href="#products">Produtos</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <br><br><br><br>
+                    <h2>Criando soluções digitais que impulsionam seu negócio</h2>
+                    
+                    
+                </div>
+                <div class="hero-info-box">
+                    <div class="info-item">
+                        <h3>Missão</h3>
+                        <p>Entregando soluções de software eficientes e inovação para os clientes</p>
+                    </div>
+                    <hr>
+                    <div class="info-item">
+                        <h3>Visão</h3>
+                        <p>Ser um fornecedor líder de serviços tecnológicos especializados, reconhecido pela nossa experiência e abordagem centrada no cliente.</p>
+                    </div>
+                    <hr>
+                    <div class="info-item">
+                        <h3>Valores</h3>
+                        <ul>
+                            <li>Excelência</li>
+                            <li>Integridade</li>
+                            <li>Segurança</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+        <section id="about" class="about-section"";>
+            <div class="container">
+                <br><br><br><br><br><br><br><br><br>
+                <div class="services-grid">
+                    <img src="logo.png" alt="" style="width: 350px;">
+                    <p>A NixTeck é uma empresa de tecnologia focada em ser a parceira estratégica de negócios que buscam excelência e inovação no ambiente digital.<br><br>
+                    Nossa missão é transformar desafios empresariais em soluções tecnológicas robustas e personalizadas. Entendemos que cada empresa é única, e é por isso que vamos além do desenvolvimento padrão.
+                </p>
+                    
+            </div>
+        </section>
+
+        <section id="services" class="services-section" style="background-color: #ebebeb;" ;>
+            <div class="container">
+                <br><br><br><br><br><br>
+                <h3>Equipe</h3>
+                <div class="services-grid">
+                    <img src="alison.png" alt="" style="width: 350px; border-radius: 30px; border: 1px solid black;">
+                    
+                    <p>Alison Ferreira da Silva, CEO da NixTech 
+                        <br>Graduando Sistemas de Informação
+                        <br> do 7º Periodo pela Unifacol.
+                    </p>
+                    
+            </div>
+        </section>
+
+        <section id="products" class="services-section" style="height: 100vh; background-color: #ffffff;";>
+            <div class="container">
+                <br><br><br><br><br><br><br><br>
+                <h3>Spacelar</h3>
+                  <div class="services-grid">
+                    <img src="produto.png" alt="" style="width: 350px; border-radius: 30px; border: 1px solid black;">
+                    
+                    <p>Spacelar é uma plataforma desenvolvida especialmente para empresários que trabalham com locação de eletrodomésticos.
+                        <br><br>
+                        Nosso objetivo é simplificar a gestão do seu negócio, oferecendo uma experiência intuitiva, moderna e totalmente online.
+                    </p>
+                    
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="container contact-info">
+            <div class="contact-block">
+                <h4 style="margin-left: 60px;">Contato</h4>
+                
+                <p><span style="font-weight: 700; margin-left: 60px;">Email: </span> alisonf.silva@unifacol.edu.br </p>
+            </div>
+            <div class="contact-block">
+                <p></p>
+                <a href="https://wa.me/558198515902?text=Olá,%20tenho%20uma%20dúvida%20sobre%20a%20NixTech."><button style="padding: 20px; border-radius: 20px;">Whatsapp</button></a>
+            </div>
+            
+        </div>
+    </footer>
+
+</body>
+<style>
+
+
+/* Variáveis */
+:root {
+    --primary-color: #ff5722; /* Laranja do botão "Get In Touch" */
+    --background-dark: #1a1a1a;
+    --background-light: #ffffff;
+    --text-light: #f0f0f0;
+    --text-dark: #333333;
+    --section-gray: #f4f4f4;
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--section-gray);
+}
+
+.container {
+    margin-top: 600px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* --- Botões --- */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+}
+
+.primary-btn:hover {
+    background-color: #e64a19;
+}
+
+.secondary-btn {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: 1px solid var(--primary-color);
+}
+
+/* --- Header e Menu de Navegação --- */
+.header {
+    background-color: var(--background-dark);
+    color: var(--text-light);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav-menu ul li {
+    margin-left: 20px;
+}
+
+.nav-menu ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    transition: color 0.3s;
+    padding: 5px 0;
+}
+
+.nav-menu ul li a:hover {
+    color: var(--primary-color);
+}
+
+.menu-toggle {
+    display: none; /* Esconde o ícone de menu em desktop */
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* --- Seção Hero (Banner Principal) --- */
+.hero-section {
+    background-color: var(--background-dark);
+    color: var(--text-light);
+    padding: 80px 0 60px 0;
+}
+
+.hero-content {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.hero-text {
+    flex: 2;
+    padding-right: 40px;
+}
+
+.hero-text h2 {
+    font-size: 3em;
+    margin-bottom: 15px;
+    line-height: 1.1;
+}
+
+.hero-text p {
+    margin-bottom: 30px;
+    font-size: 1.1em;
+    color: #ccc;
+}
+
+.hero-info-box {
+    flex: 1;
+    background-color: #2a2a2a; /* Fundo mais claro para a caixa de info */
+    padding: 20px;
+}
+
+.hero-info-box h3 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.hero-info-box p,
+.hero-info-box ul {
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+.hero-info-box hr {
+    border: 0;
+    height: 1px;
+    background: #444;
+    margin: 15px 0;
+}
+
+.hero-info-box ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.hero-info-box ul li:before {
+    content: '• ';
+    color: var(--primary-color);
+}
+
+/* --- Seção Sobre Nós --- */
+.about-section {
+    background-color: var(--background-light);
+    padding: 60px 0;
+    margin-top: 10vh;
+}
+
+.about-section h3 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.about-section p {
+    margin-bottom: 30px;
+    max-width: 800px;
+    font-size: 25px;
+    font-weight: 100;
+}
+
+.about-section img{
+    width: 150px;
+    position: relative;
+    margin-right: 200px;
+}
+
+.team-heading {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.team-members {
+    display: flex;
+    gap: 30px;
+}
+
+.member {
+    text-align: center;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    background-color: #ccc;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+}
+
+/* --- Seção Serviços --- */
+.services-section {
+    background-color: var(--section-gray);
+    padding: 60px 0;
+}
+
+.services-section p{
+    font-size: 25px;
+    font-weight: 100;
+}
+
+.services-section h3 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: var(--text-dark);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.service-item {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.service-item i {
+    font-size: 1.5em;
+    color: var(--text-dark); /* Ícones escuros na imagem */
+    width: 30px;
+}
+
+.service-item h4 {
+    font-size: 1.1em;
+    margin: 0;
+}
+
+.service-item p {
+    font-size: 0.9em;
+}
+
+/* --- Rodapé (Contact Us) --- */
+.footer {
+    background-color: var(--background-dark);
+    color: var(--text-light);
+    padding: 40px 0;
+}
+
+.footer button{
+    width: 150px;
+    margin-right: 100px;
+    font-size: 16px;
+    background-color: #2db834;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+}
+
+.footer button:hover{
+    background-color: #000000;
+    color: white;
+    font-weight: 600;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #333; /* Linha sutil no topo do footer */
+    padding-top: 20px;
+}
+
+
+.social-block a {
+    color: var(--text-light);
+    font-size: 1.2em;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.social-block a:hover {
+    color: var(--primary-color);
+}
+
+.social-block .secondary-btn {
+    margin-left: 25px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+</style>
+
+</html>
